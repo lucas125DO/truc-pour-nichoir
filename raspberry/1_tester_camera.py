@@ -12,7 +12,7 @@ time.sleep(2)   # la caméra règle la lumière
 
 camera.capture_file("test.jpg")
 camera.stop()
-print("Une photo a été enregistrée") : "test.jpg" 
+print("Une photo a été enregistrée", "test.jpg")
 
 import requests
 
